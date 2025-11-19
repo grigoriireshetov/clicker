@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Clicker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1>💰 Coin Clicker</h1>
+            <div class="coin-display">
+                <span class="coin-label">Coins:</span>
+                <span id="coinCount" class="coin-count">0</span>
+            </div>
+        </div>
+        
+        <div class="click-area">
+            <button id="clickButton" class="click-button">
+                <span class="coin-icon">🪙</span>
+                <span class="click-text">Click Me!</span>
+            </button>
+            <div id="coinAnimation" class="coin-animation"></div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Total Clicks:</span>
+                <span id="totalClicks" class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Coins Per Click:</span>
+                <span id="coinsPerClick" class="stat-value">1</span>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="dist/game.js"></script>
+</body>
+</html>
+
+
